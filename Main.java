@@ -12,15 +12,15 @@ public class Main {
             int stitches = 0;
             
             while (true) {
-                String decision = IO.readln("What would you like to do? Add stitch (s) Add row (r) or Stop (stop)?");
+                String decision = IO.readln("What would you like to do? Add stitch (s) Add row (r) Undo (u) or Stop (stop)?");
                 String letter = decision.trim().toLowerCase();
                 
                 if (letter.equals("s")) {
                     stitches++;
-                    
                 } else if (letter.equals("r")) {
                     rows++;
-                    
+                } else if (letter.equals("u")) {
+                    stitches--;
                 } else if (letter.equals("stop")) {
                     IO.println("Project " + name + " stopped.");
                     IO.println("Stitches: " + stitches);
