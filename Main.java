@@ -2,17 +2,17 @@ public class Main {
     public static void main(String[] args) {
         
 
-        String start = IO.readln("Would you like to start a project?");
+        String start = IO.readln("Would you like to start a project? ");
         String n = start.trim().toLowerCase();
         if (n.equals("yes")) {
-            String name = IO.readln("What is the name of your project?");
+            String name = IO.readln("What is the name of your project? ");
             IO.println("Starting project: " + name);
             
             int rows = 0;
             int stitches = 0;
             
             while (true) {
-                String decision = IO.readln("What would you like to do? Add stitch (s) Add row (r) Undo (u) or Stop (stop)?");
+                String decision = IO.readln("What would you like to do? Add stitch (s) Add row (r) Undo (u) or Stop (stop)? ");
                 String letter = decision.trim().toLowerCase();
                 
                 if (letter.equals("s")) {
